@@ -1,0 +1,5 @@
+# Integrity checks hash bytes; keep pinned inputs identical on Windows and Unix.
+/benchmarks/tau2_bench_lite/** text eol=lf
+/agent_harness/** text eol=lf
+/slices/SHA256SUMS text eol=lf
+/slices/*.json text eol=lf
