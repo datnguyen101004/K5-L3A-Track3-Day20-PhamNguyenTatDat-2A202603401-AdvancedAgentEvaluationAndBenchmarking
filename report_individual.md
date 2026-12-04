@@ -1,4 +1,6 @@
-# Report C-M1 — 2A202603401
+# Report C-M1 — Phạm Nguyễn Tất Đạt
+
+**MSSV:** `2A202603401` · **Lớp:** K5-L3A · **Hình thức:** Bài cá nhân
 
 Frozen at `2026-12-04T11:11:11+07:00` · benchmark `tau2-bench-retail` @ `7c1e4b9a2f05` · harness `dac13471cfe4` (git, dirty=False)
 
